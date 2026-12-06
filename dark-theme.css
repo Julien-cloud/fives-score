@@ -145,3 +145,46 @@
 [data-theme="dark"] .coach-page .coach-category.speed .coach-category-head>span { background: var(--dark-amber); }
 [data-theme="dark"] .coach-page .coach-category.accuracy .coach-category-head>span { background: var(--dark-blue); }
 [data-theme="dark"] .coach-page .coach-category.finishing .coach-category-head>span { background: var(--dark-red); }
+
+html[data-theme="dark"] .home-upcoming-team[style] {
+  background:color-mix(in srgb,var(--shirt-color) 28%,#15232e);
+  border-color:color-mix(in srgb,var(--shirt-color) 65%,#8c9ca8);
+  border-left-color:var(--shirt-color);
+  color:#edf4fa;
+}
+
+html .match .upcoming-teams > [data-shirt-team],
+html .match .completed-team[data-shirt-team] {
+  background:color-mix(in srgb,var(--shirt-color) 12%,#ffffff);
+  border:1px solid color-mix(in srgb,var(--shirt-color) 65%,#a0a9ad);
+  border-left:3px solid var(--shirt-color);
+  border-radius:9px;
+  padding:10px;
+  color:color-mix(in srgb,var(--shirt-color) 35%,#152331);
+}
+html .match .completed-team[data-shirt-team] b {
+  color:inherit;
+}
+html .match .match-odds > div span:first-child,
+html .match .prediction-split > span:first-child {
+  color:color-mix(in srgb,var(--prediction-a) 40%,#152331);
+}
+html .match .match-odds > div span:last-child,
+html .match .prediction-split > span:last-child {
+  color:color-mix(in srgb,var(--prediction-b) 40%,#152331);
+}
+html[data-theme="dark"] .match .upcoming-teams > [data-shirt-team],
+html[data-theme="dark"] .match .completed-team[data-shirt-team] {
+  background:color-mix(in srgb,var(--shirt-color) 28%,#15232e);
+  border-color:color-mix(in srgb,var(--shirt-color) 65%,#8c9ca8);
+  border-left-color:var(--shirt-color);
+  color:#edf4fa;
+}
+html[data-theme="dark"] .match .match-odds > div span:first-child,
+html[data-theme="dark"] .match .prediction-split > span:first-child {
+  color:color-mix(in srgb,var(--prediction-a) 45%,#ffffff);
+}
+html[data-theme="dark"] .match .match-odds > div span:last-child,
+html[data-theme="dark"] .match .prediction-split > span:last-child {
+  color:color-mix(in srgb,var(--prediction-b) 45%,#ffffff);
+}

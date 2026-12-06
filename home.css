@@ -23,3 +23,9 @@
     max-height: none;
   }
 }
+
+.home-upcoming-team[style] {
+  background:color-mix(in srgb,var(--shirt-color) 10%,#ffffff);
+  border-color:color-mix(in srgb,var(--shirt-color) 40%,#dbe7df);
+  border-left-color:var(--shirt-color);
+}
