@@ -1,4 +1,4 @@
--- Version générée par Supabase après application sur TEST.
+-- Version générée par Supabase après application sur PROD.
 alter table public.matches
   add column if not exists own_goals_a integer not null default 0 check (own_goals_a >= 0),
   add column if not exists own_goals_b integer not null default 0 check (own_goals_b >= 0);

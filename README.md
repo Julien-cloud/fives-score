@@ -84,3 +84,5 @@ En production, le modèle utilise les matchs actuels de la ligue active et réap
 L’impact ajusté est une régression ridge de la marge relative sur les effectifs (+1/k en A, −1/k en B), régularisée à 1. Les joueurs toujours alignés ensemble restent partiellement indissociables. L’équilibrage ajoute à l’écart moyen de probabilités la dispersion pondérée des huit variantes ; Rotation conserve ses priorités avant ce départage.
 
 Les champs `own_goals_a/b` représentent les CSC adverses crédités au score de chaque équipe. Les buts non attribués sont calculés par différence, jamais inventés. Les contributions relatives utilisent les buts hors CSC. Les feuilles incomplètes restent utiles aux résultats collectifs.
+
+Migration CSC appliquée en production : `20261225184351_add_match_credited_own_goals.sql`. Les valeurs historiques sont initialisées à zéro, sans déduire de CSC des buts non attribués.
