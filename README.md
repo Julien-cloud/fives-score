@@ -78,3 +78,5 @@ Le module `stats-predictor.js` combine cinq variables lissées (résultats, marg
 La référence repose sur les données corrigées disponibles aujourd’hui : le bilan chronologique évite les résultats futurs dans chaque étape mais ne constitue pas un jeu de test indépendant du développement. Ne pas annoncer une supériorité prédictive future comme démontrée. Les feuilles individuelles incohérentes ne sont pas interprétées comme des zéros ; les résultats collectifs cohérents restent utilisables.
 
 Vérifications : Node 24.15+ (ou 22.22.2+), `npm ci`, puis `npm test`. Les tests DOM utilisent une base en mémoire et ne modifient jamais Supabase. `node scripts/evaluate-statistics.cjs` reproduit le bilan de l’instantané public, sans accès réseau.
+
+En production, le modèle utilise les matchs actuels de la ligue active et réapprend avec les nouveaux résultats ; l’instantané de test n’est jamais sélectionné. Migration de retrait appliquée : `20261225173114_remove_manual_player_ratings.sql`.
