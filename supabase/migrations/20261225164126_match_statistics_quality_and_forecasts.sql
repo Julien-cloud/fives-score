@@ -1,4 +1,4 @@
--- Appliquée sur TEST ; version retournée par Supabase.
+-- Appliquée sur PROD ; version retournée par Supabase.
 alter table public.matches
   add column if not exists stats_complete boolean,
   add column if not exists duration_minutes integer,

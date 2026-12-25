@@ -1,5 +1,5 @@
 {
-  "name": "fives-score-test",
+  "name": "fives-score",
   "private": true,
   "scripts": {
     "test": "node --test tests/*.test.cjs"
