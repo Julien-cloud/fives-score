@@ -88,3 +88,5 @@ La saisie et les statistiques individuelles utilisent uniquement les buts et pas
 Migration CSC appliquée en production : `20261225184351_add_match_credited_own_goals.sql`. Les valeurs historiques sont initialisées à zéro, sans déduire de CSC des buts non attribués.
 
 Les champs de durée et d’état de saisie ne sont plus affichés dans l’éditeur, et aucun badge de vérification individuelle n’apparaît sur les matchs. Les métadonnées historiques sont préservées à l’édition ; les nouveaux matchs ne reçoivent pas de validation manuelle implicite.
+
+Connexion admin dans Safari : `admin-login.js` complète le lien email par une connexion Supabase email/mot de passe. Un administrateur déjà connecté peut définir son mot de passe dans les paramètres via `auth.updateUser`; la connexion utilise `auth.signInWithPassword`. Aucun mot de passe n’est stocké par le code applicatif. La persistance de session reste gérée par Supabase dans le navigateur, sans transfert des sessions du lecteur email. Les projets test et production ont des comptes et mots de passe indépendants.
